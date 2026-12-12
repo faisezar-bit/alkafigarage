@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="ورشة الكافي — دوزان السيارات بدقة وخبرة في اللاذقية. تواصل معنا عبر واتساب لمعرفة الأسعار وحجز الخدمة.">
+  <title>ورشة الكافي | دوزان السيارات</title>
+  <style>
+    :root{--bg:#0c0c0e;--panel:#171719;--red:#e21b2d;--red2:#ff3445;--text:#f6f6f7;--muted:#b8b8bd;--line:#303034}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,92%);margin:auto}
+    .topbar{border-bottom:1px solid #29292d;background:#101012}
+    .topbar .container{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;font-size:13px;color:var(--muted)}
+    .status{display:inline-flex;align-items:center;gap:8px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#35d07f;box-shadow:0 0 12px #35d07f66}
+    header{position:sticky;top:0;z-index:5;background:#0c0c0eeF;backdrop-filter:blur(12px);border-bottom:1px solid #252529}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900}
+    .logo{width:46px;height:46px;border:2px solid var(--red);display:grid;place-items:center;transform:skew(-7deg);background:linear-gradient(135deg,#242428,#09090a);font-size:22px;color:var(--red2);font-weight:900}
+    .brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:.5px}
+    .navlinks{display:flex;gap:24px;color:#ddd;font-size:14px}
+    .navlinks a:hover{color:var(--red2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:8px;font-weight:800;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn-red{background:var(--red);color:white;box-shadow:0 8px 25px #e21b2d30}
+    .btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+    .btn-outline{border-color:#45454a;background:#161619}
+    .btn-outline:hover{border-color:var(--red)}
+    .hero{position:relative;overflow:hidden;padding:84px 0 76px;background:radial-gradient(ellipse at 15% 35%,#e21b2d25,transparent 38%),linear-gradient(110deg,#111113,#0b0b0d 60%)}
+    .hero:after{content:"";position:absolute;left:-50px;bottom:-120px;width:390px;height:390px;border:35px solid #e21b2d12;border-radius:50%;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:46px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff6673;font-size:13px;font-weight:800;letter-spacing:.5px}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}
+    h1{font-size:clamp(36px,5.3vw,64px);line-height:1.2;margin:16px 0 20px;font-weight:950;letter-spacing:-1.5px}
+    h1 span{color:var(--red)}
+    .hero p{color:#c4c4c9;max-width:570px;font-size:17px;margin:0 0 26px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{margin-top:25px;color:#a9a9af;font-size:13px}
+    .hero-art{min-height:330px;position:relative;display:grid;place-items:center}
+    .ring{width:min(360px,80vw);aspect-ratio:1;border:1px solid #e21b2d55;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 70px #e21b2d12,inset 0 0 60px #e21b2d0c;position:relative}
+    .ring:before,.ring:after{content:"";position:absolute;border:1px solid #ffffff13;border-radius:50%;inset:22px}
+    .ring:after{inset:48px;border-color:#e21b2d45}
+    .car-icon{font-size:116px;filter:drop-shadow(0 12px 18px #000);transform:scaleX(-1)}
+    .art-label{position:absolute;background:#18181b;border:1px solid #3b3b40;padding:10px 14px;border-radius:8px;font-size:12px;box-shadow:0 12px 30px #0006}
+    .art-label b{color:var(--red2);display:block;font-size:15px}
+    .label-one{top:30px;right:0}.label-two{bottom:26px;left:0}
+    .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#111113}
+    .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0}
+    .stat{text-align:center;border-left:1px solid var(--line);padding:4px 12px}
+    .stat:last-child{border-left:0}
+    .stat strong{display:block;font-size:18px}.stat span{font-size:12px;color:var(--muted)}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+    .section-head .eyebrow{justify-content:center}
+    h2{font-size:clamp(27px,4vw,39px);margin:12px 0;font-weight:900}
+    .section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:linear-gradient(145deg,#19191c,#121214);border:1px solid #303035;border-radius:14px;padding:26px;min-height:230px;transition:.2s}
+    .service:hover{border-color:#9e202b;transform:translateY(-4px)}
+    .service-icon{width:52px;height:52px;border-radius:12px;background:#e21b2d1b;border:1px solid #e21b2d50;display:grid;place-items:center;font-size:25px;margin-bottom:17px}
+    .service h3{margin:0 0 9px;font-size:19px}
+    .service p{color:var(--muted);font-size:14px;margin:0 0 15px}
+    .price{color:#ff5967;font-size:13px;font-weight:800}
+    .about{background:#121214;border-top:1px solid #252529;border-bottom:1px solid #252529}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:center}
+    .about-card{background:linear-gradient(135deg,#241215,#151517);border:1px solid #56232a;border-radius:18px;padding:30px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+    .big-mark{font-size:55px;color:var(--red);font-weight:1000;line-height:1}
+    .about-card strong{font-size:24px}
+    .about-card p{color:#c4c4c9;font-size:14px}
+    .about-copy p{color:var(--muted)}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+    .check{font-size:14px;color:#eee}.check:before{content:"✓";color:var(--red2);font-weight:900;margin-left:9px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact-card{background:var(--panel);border:1px solid #303035;border-radius:14px;padding:25px}
+    .contact-card h3{margin:0 0 8px}
+    .contact-card p{color:var(--muted);font-size:14px;margin:0 0 18px}
+    .map-placeholder{min-height:180px;border-radius:10px;background:linear-gradient(135deg,#202024,#141416);border:1px dashed #505056;display:grid;place-items:center;text-align:center;padding:20px;color:#c4c4c9;margin-bottom:16px}
+    .map-placeholder .pin{font-size:34px;color:var(--red2)}
+    footer{border-top:1px solid #29292d;padding:24px 0;color:#a6a6ad;font-size:12px}
+    .footer-row{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}
+    .whatsapp-float{position:fixed;bottom:20px;left:20px;z-index:10;width:58px;height:58px;border-radius:50%;background:#25d366;color:#06150b;display:grid;place-items:center;font-size:28px;box-shadow:0 10px 30px #0008;border:3px solid #ffffff22}
+    .whatsapp-float:hover{transform:scale(1.05)}
+    .mobile-menu{display:none}
+    @media(max-width:800px){
+      .navlinks{display:none}.hero{padding:56px 0 48px}.hero-grid{grid-template-columns:1fr;gap:18px}.hero-art{min-height:260px;grid-row:1}.ring{width:260px}.car-icon{font-size:85px}.label-one{top:10px;right:2%}.label-two{bottom:5px;left:2%}
+      .services{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:24px}.contact-grid{grid-template-columns:1fr}section{padding:56px 0}
+    }
+    @media(max-width:520px){
+      .topbar .container{font-size:11px}.topbar .container span:last-child{display:none}
+      nav{padding:10px 0}.brand{font-size:14px}.logo{width:40px;height:40px}
+      nav>.btn{padding:9px 11px;font-size:12px}
+      .hero-grid{gap:8px}.hero-art{min-height:235px}.ring{width:225px}.car-icon{font-size:75px}
+      h1{font-size:39px}.hero p{font-size:15px}.actions .btn{width:100%}
+      .stats-grid{padding:16px 0}.stat strong{font-size:15px}.stat span{font-size:10px}
+      .services{grid-template-columns:1fr}.service{min-height:auto;padding:22px}
+      .checklist{grid-template-columns:1fr}.about-card{min-height:220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span class="status"><i class="dot"></i> دقة بالعمل وخبرة بالتفاصيل</span>
+      <span>اللاذقية — الصناعة الجديدة</span>
+    </div>
+  </div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home" aria-label="ورشة الكافي">
+        <span class="logo">K</span>
+        <span>ورشة الكافي<small>لخدمات دوزان السيارات</small></span>
+      </a>
+      <div class="navlinks">
+        <a href="#services">خدماتنا</a><a href="#about">ليش الكافي؟</a><a href="#contact">تواصل معنا</a>
+      </div>
+      <a class="btn btn-red" href="https://wa.me/963997136966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A" target="_blank" rel="noopener">احكِ معنا ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">ورشة الكافي — اللاذقية</div>
+          <h1>ثبات أفضل.<br><span>أمان أكبر.</span></h1>
+          <p>دوزان السيارات البنزين والديزل، باهتمام بالتفاصيل ودقة بالعمل. لأن ثبات سيارتك على الطريق مو تفصيل صغير.</p>
+          <div class="actions">
+            <a class="btn btn-red" href="https://wa.me/963997136966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D8%B2%D8%A7%D9%86" target="_blank" rel="noopener">اسأل عن السعر عبر واتساب ↗</a>
+            <a class="btn btn-outline" href="#services">اكتشف خدماتنا ↓</a>
+          </div>
+          <div class="hero-note">خبرتنا… بتبان على الطريق.</div>
+        </div>
+        <div class="hero-art" aria-label="تصميم رمزي لسيارة">
+          <div class="ring"><div class="car-icon">🚘</div></div>
+          <div class="art-label label-one"><b>دوزان سيارات</b>بنزين وديزل</div>
+          <div class="art-label label-two"><b>اهتمام بالتفاصيل</b>قبل ما ترجع للطريق</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>دقة بالعمل</strong><span>اهتمام بالتفاصيل</span></div>
+        <div class="stat"><strong>بنزين وديزل</strong><span>لمختلف أنواع السيارات</span></div>
+        <div class="stat"><strong>اللاذقية</strong><span>الصناعة الجديدة — الطريق العام</span></div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">شو منقدّم؟</div>
+          <h2>خدماتنا</h2>
+          <p>اختار الخدمة وتواصل معنا لنعطيك السعر المناسب حسب نوع سيارتك.</p>
+        </div>
+        <div class="services">
+          <article class="service">
+            <div class="service-icon">⚙️</div>
+            <h3>دوزان السيارات</h3>
+            <p>خدمة دوزان للمساعدة على تحسين ثبات السيارة واستقامة سيرها حسب حالة السيارة ومواصفاتها.</p>
+            <div class="price">السعر: حسب نوع السيارة</div>
+          </article>
+          <article class="service">
+            <div class="service-icon">🛞</div>
+            <h3>فحص حالة الدوزان</h3>
+            <p>الاستفسار عن حالة الدوزان والأعراض اللي عم تلاحظها قبل تحديد الخدمة المناسبة.</p>
+            <div class="price">تواصل معنا لمعرفة التفاصيل</div>
+          </article>
+          <article class="service">
+            <div class="service-icon">🚗</div>
+            <h3>سيارات بنزين وديزل</h3>
+            <p>استفسر عن إمكانية خدمة سيارتك حسب النوع والموديل قبل ما تزور الورشة.</p>
+            <div class="price">تأكيد الخدمة عبر واتساب</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-card">
+          <div class="big-mark">K.</div>
+          <div><strong>ورشة الكافي</strong><p>دقة بالعمل وخبرة بالتفاصيل</p></div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">اختيارك بيفرق</div>
+          <h2>خلي سيارتك جاهزة للطريق</h2>
+          <p>منهتم بتفاصيل الدوزان لأن القيادة المريحة والثبات على الطريق بيبلّشوا من ضبط السيارة بشكل صحيح. تواصل معنا قبل الزيارة حتى نأكد لك الخدمة والسعر.</p>
+          <div class="checklist">
+            <div class="check">دوزان سيارات بنزين وديزل</div>
+            <div class="check">تواصل مباشر وسريع</div>
+            <div class="check">توضيح السعر قبل الخدمة</div>
+            <div class="check">موقع واضح باللاذقية</div>
+          </div>
+          <a class="btn btn-red" href="https://wa.me/963997136966" target="_blank" rel="noopener">تواصل مع أبو العبد ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">نحنا جاهزين نساعدك</div>
+          <h2>تواصل معنا</h2>
+          <p>اسأل عن السعر، نوع السيارة، أو أفضل وقت لزيارة الورشة.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>📍 عنوان الورشة</h3>
+            <p>اللاذقية — الصناعة الجديدة، الطريق العام، مقابل مكتب الدور بالطرف المقابل.</p>
+            <div class="map-placeholder"><div><div class="pin">⌖</div><strong>ورشة الكافي — اللاذقية</strong><br><small>افتح البحث على خرائط Google للوصول للموقع</small></div></div>
+            <a class="btn btn-outline" style="width:100%" href="https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%85%D9%82%D8%A7%D8%A8%D9%84%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1" target="_blank" rel="noopener">افتح الموقع على الخريطة ↗</a>
+          </div>
+          <div class="contact-card">
+            <h3>💬 احكِ معنا مباشرة</h3>
+            <p>تواصل مع أبو العبد عبر واتساب للاستفسار عن الخدمة والأسعار.</p>
+            <p><strong>رقم التواصل:</strong> 0997133696</p>
+            <a class="btn btn-red" style="width:100%;margin-bottom:12px" href="https://wa.me/963997136966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D8%B9%D8%A8%D8%AF%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A" target="_blank" rel="noopener">افتح محادثة واتساب ↗</a>
+            <a class="btn btn-outline" style="width:100%" href="tel:+963997136966">اتصل الآن</a>
+            <p style="font-size:12px;margin-top:16px">ملاحظة: الأسعار غير منشورة حالياً لأنها تختلف حسب نوع السيارة والخدمة المطلوبة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year">2026</span> ورشة الكافي — جميع الحقوق محفوظة</span>
+      <span>خبرتنا… بتبان على الطريق.</span>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/963997136966" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">☏</a>
+</body>
+</html>
